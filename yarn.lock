@@ -1598,10 +1598,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"discord-api-types@npm:^0.37.48":
-  version: 0.37.48
-  resolution: "discord-api-types@npm:0.37.48"
-  checksum: aebc89f6bd123fb810f282f83a38923918f98692c23ad203f389c9b2666ea090c86dcd397ce85e1a11595a5325d4ef1a8a0e94a93c576cece897b873402d69eb
+"discord-api-types@npm:^0.38.64":
+  version: 0.38.64
+  resolution: "discord-api-types@npm:0.38.64"
+  checksum: 148a1a741adae7e7e7d6e20e87f16f665187f770ef73153e8544b1791a59a6d08874f2550c97eef923a5608c5dbfc32d6ec4db77c00b632857ae8161eb7d34d9
   languageName: node
   linkType: hard
 
@@ -3797,7 +3797,7 @@ __metadata:
     "@typescript-eslint/eslint-plugin": ^5.54.1
     "@typescript-eslint/parser": ^5.54.1
     bullmq: ^2.4.0
-    discord-api-types: ^0.37.48
+    discord-api-types: ^0.38.64
     discord.js: 13.15.1
     eslint: ^8.57.1
     fuse.js: ^6.6.2
