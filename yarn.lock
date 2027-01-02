@@ -12,33 +12,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/code-frame@npm:^7.0.0":
-  version: 7.18.6
-  resolution: "@babel/code-frame@npm:7.18.6"
-  dependencies:
-    "@babel/highlight": ^7.18.6
-  checksum: 195e2be3172d7684bf95cff69ae3b7a15a9841ea9d27d3c843662d50cdd7d6470fd9c8e64be84d031117e4a4083486effba39f9aef6bbb2c89f7f21bcfba33ba
-  languageName: node
-  linkType: hard
-
-"@babel/helper-validator-identifier@npm:^7.18.6":
-  version: 7.18.6
-  resolution: "@babel/helper-validator-identifier@npm:7.18.6"
-  checksum: e295254d616bbe26e48c196a198476ab4d42a73b90478c9842536cf910ead887f5af6b5c4df544d3052a25ccb3614866fa808dc1e3a5a4291acd444e243c0648
-  languageName: node
-  linkType: hard
-
-"@babel/highlight@npm:^7.18.6":
-  version: 7.18.6
-  resolution: "@babel/highlight@npm:7.18.6"
-  dependencies:
-    "@babel/helper-validator-identifier": ^7.18.6
-    chalk: ^2.0.0
-    js-tokens: ^4.0.0
-  checksum: 92d8ee61549de5ff5120e945e774728e5ccd57fd3b2ed6eace020ec744823d4a98e242be1453d21764a30a14769ecd62170fba28539b211799bbaf232bbb2789
-  languageName: node
-  linkType: hard
-
 "@babel/runtime@npm:^7.20.6":
   version: 7.20.6
   resolution: "@babel/runtime@npm:7.20.6"
@@ -69,188 +42,188 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@commitlint/cli@npm:^21.3.0":
-  version: 21.3.0
-  resolution: "@commitlint/cli@npm:21.3.0"
+"@commitlint/cli@npm:^21.4.0":
+  version: 21.4.0
+  resolution: "@commitlint/cli@npm:21.4.0"
   dependencies:
-    "@commitlint/config-conventional": ^21.3.0
-    "@commitlint/format": ^21.3.0
-    "@commitlint/lint": ^21.3.0
-    "@commitlint/load": ^21.3.0
-    "@commitlint/read": ^21.3.0
-    "@commitlint/types": ^21.3.0
+    "@commitlint/config-conventional": ^21.4.0
+    "@commitlint/format": ^21.4.0
+    "@commitlint/lint": ^21.4.0
+    "@commitlint/load": ^21.4.0
+    "@commitlint/read": ^21.4.0
+    "@commitlint/types": ^21.4.0
     tinyexec: ^1.0.0
     yargs: ^18.0.0
   bin:
     commitlint: cli.js
-  checksum: 0bd3a73f34aff7edf47676f028c6bd71e662674335c83a9111b742c82b3ecf1634d2b7714b32d1680bc5ddbf7f26b6074e029370711c706f9724099da2430170
+  checksum: fed46f07a9b3a6079595fb31b4598a2d5e82a0d84becaf50838d8c993c75b9ac719bb9ddf6c11f50ee324793b55e5747a06a1c2ed03692994405c52f6ab0b64b
   languageName: node
   linkType: hard
 
-"@commitlint/config-conventional@npm:^21.3.0":
-  version: 21.3.0
-  resolution: "@commitlint/config-conventional@npm:21.3.0"
+"@commitlint/config-conventional@npm:^21.4.0":
+  version: 21.4.0
+  resolution: "@commitlint/config-conventional@npm:21.4.0"
   dependencies:
-    "@commitlint/types": ^21.3.0
+    "@commitlint/types": ^21.4.0
     conventional-changelog-conventionalcommits: ^10.0.0
-  checksum: 9bb5a8df6c26fbde146c6bbebbbc8e72ed55a944cea089db63514701f1fd7fff8da0884cdbbb5f069f54da21ea0c848b005dfb209e8646e024a70c972560fdc8
+  checksum: 18dedabfa6a3b0fa9e05d3882ebc5541d02bdfa81155b06cdc010e75916f35feb6c2d06ec57d90c8b36adf76062976317b9c064f9f895cae11aea71448e157fa
   languageName: node
   linkType: hard
 
-"@commitlint/config-validator@npm:^21.3.0":
-  version: 21.3.0
-  resolution: "@commitlint/config-validator@npm:21.3.0"
+"@commitlint/config-validator@npm:^21.4.0":
+  version: 21.4.0
+  resolution: "@commitlint/config-validator@npm:21.4.0"
   dependencies:
-    "@commitlint/types": ^21.3.0
+    "@commitlint/types": ^21.4.0
     ajv: ^8.11.0
-  checksum: 28a5c29093dc649e0adf8a2710b9a8808173c039dee16fb693c50169093ae94e9b32d37aa40482ef83dadfcf62a2578c2e12ec2711e296b74151bd3064473812
+  checksum: 5e1206d36d329758e5f30d0727d703c972afe52af417170bcd469b18745c25d460028346dd6defe91a0f2ba9d220e6324cef9e3b6e6326c1340e281b1e329862
   languageName: node
   linkType: hard
 
-"@commitlint/ensure@npm:^21.3.0":
-  version: 21.3.0
-  resolution: "@commitlint/ensure@npm:21.3.0"
+"@commitlint/ensure@npm:^21.4.0":
+  version: 21.4.0
+  resolution: "@commitlint/ensure@npm:21.4.0"
   dependencies:
-    "@commitlint/types": ^21.3.0
+    "@commitlint/types": ^21.4.0
     es-toolkit: ^1.46.0
-  checksum: 0b6d0e85e576c426a9733446100b3ee497dc29a299eba7ee557ebd0898c8c69f1773aa2b3aa86323089319616062defc3a4594fafd6d8099850b3f0de5aeb1ff
+  checksum: 30092fe95bdfd16551c85612a791a1c24845446892b359cfc72d1d460aca62d9d1f8f3a3dd21aef746f9e674c6c10939a327a51d5710d09b817112cdfc7fb5df
   languageName: node
   linkType: hard
 
-"@commitlint/execute-rule@npm:^21.0.1":
-  version: 21.0.1
-  resolution: "@commitlint/execute-rule@npm:21.0.1"
-  checksum: 95ac27ae4920db0bd6d3c403ba396ab8dec425ddd0f9c033de911f1702f8f6c1a4099cfc3684803120537826a89467e0ec615f577ab65cd7fad2d0fef3accde2
+"@commitlint/execute-rule@npm:^21.4.0":
+  version: 21.4.0
+  resolution: "@commitlint/execute-rule@npm:21.4.0"
+  checksum: 0232141ec8e58aaf6cad17ae1200afee84e9be3907a16de15966bad419a31ac8da0e3ffde90b3d4e783762e75dbba2431b429e9f31d0617e6dd67611424bb3cb
   languageName: node
   linkType: hard
 
-"@commitlint/format@npm:^21.3.0":
-  version: 21.3.0
-  resolution: "@commitlint/format@npm:21.3.0"
+"@commitlint/format@npm:^21.4.0":
+  version: 21.4.0
+  resolution: "@commitlint/format@npm:21.4.0"
   dependencies:
-    "@commitlint/types": ^21.3.0
+    "@commitlint/types": ^21.4.0
     picocolors: ^1.1.1
-  checksum: 17b90f0aa5ff6212d8295b470c11578d3dc340693d850de73132d0affcfca5f357ad35a429a6b3c321665d21379121dd5dd7e9abc8e0c8078e11d7209839d511
+  checksum: 60ddf03ca1f26a397fa7fc31e05213c364b6114bd57a529606c00ca2fa24eac68e65a08998e6e18c5b872a63259987783b61d3f02cac7103f236bf82509c742d
   languageName: node
   linkType: hard
 
-"@commitlint/is-ignored@npm:^21.3.0":
-  version: 21.3.0
-  resolution: "@commitlint/is-ignored@npm:21.3.0"
+"@commitlint/is-ignored@npm:^21.4.0":
+  version: 21.4.0
+  resolution: "@commitlint/is-ignored@npm:21.4.0"
   dependencies:
-    "@commitlint/types": ^21.3.0
+    "@commitlint/types": ^21.4.0
     semver: ^7.6.0
-  checksum: fe2dfe109d8c4d8609cf213b288b16c477b8d1345f4602310465f8918282c0c6c6c995f52a4fd68d7ece2b57e6a1f57874f5bbaf3053917e264863a5375ab20e
+  checksum: 09a3f1854bbbfc53292a2d09ce1a7a955529937075c70a1f651ae24284c986719404369c745dee199f411235efa6f1ceda30ae647403d9dd826ce6808a61b592
   languageName: node
   linkType: hard
 
-"@commitlint/lint@npm:^21.3.0":
-  version: 21.3.0
-  resolution: "@commitlint/lint@npm:21.3.0"
+"@commitlint/lint@npm:^21.4.0":
+  version: 21.4.0
+  resolution: "@commitlint/lint@npm:21.4.0"
   dependencies:
-    "@commitlint/is-ignored": ^21.3.0
-    "@commitlint/parse": ^21.3.0
-    "@commitlint/rules": ^21.3.0
-    "@commitlint/types": ^21.3.0
-  checksum: 592b0896eba9f4b8700df5c59e9aac7e8d9e5e3f07714248f33c18cbb424b9bd2f9aa7e7bb8e2a4d5d955befa5fc9e0eeb1a1ce9585984eadf7803a6182b082e
+    "@commitlint/is-ignored": ^21.4.0
+    "@commitlint/parse": ^21.4.0
+    "@commitlint/rules": ^21.4.0
+    "@commitlint/types": ^21.4.0
+  checksum: 80a2f6bbc6127102c46da4fafcae288129f8876ecd6e6fa78fec27f215dddbd0f768d7609c46feb364940f861d34e65c0a4e341549fe94825226e448ea25deb3
   languageName: node
   linkType: hard
 
-"@commitlint/load@npm:^21.3.0":
-  version: 21.3.0
-  resolution: "@commitlint/load@npm:21.3.0"
+"@commitlint/load@npm:^21.4.0":
+  version: 21.4.0
+  resolution: "@commitlint/load@npm:21.4.0"
   dependencies:
-    "@commitlint/config-validator": ^21.3.0
-    "@commitlint/execute-rule": ^21.0.1
-    "@commitlint/resolve-extends": ^21.3.0
-    "@commitlint/types": ^21.3.0
-    cosmiconfig: ^9.0.1
+    "@commitlint/config-validator": ^21.4.0
+    "@commitlint/execute-rule": ^21.4.0
+    "@commitlint/resolve-extends": ^21.4.0
+    "@commitlint/types": ^21.4.0
+    cosmiconfig: ^10.0.0
     es-toolkit: ^1.46.0
     is-plain-obj: ^4.1.0
     jiti: ^2.6.1
     picocolors: ^1.1.1
-  checksum: 373815a6c5f1e1e6552298d05511b0e12467b7bb08e91c119cb0303b30708fcc94eb6a68337a5d00c614188f30bd249747a5dda848e27b775bf6c252eb06775c
+  checksum: ad1d457827d4380203f6fe841b29d4023e6cf6b499d3fe2d0485aa231b9274b0efda201b8fd7ea8166a40343e8bac57ee2e6a9afd704d3dbbec40c3de7700672
   languageName: node
   linkType: hard
 
-"@commitlint/message@npm:^21.2.0":
-  version: 21.2.0
-  resolution: "@commitlint/message@npm:21.2.0"
-  checksum: 1d61b73e41ffd9a22ccee5c6a7880376b27f870185b31eab8d24395fe495df89dcb204ab7535af39d49b7e9340c30cd977f7c9ec0e695c2696dbe272e1f4b6e8
+"@commitlint/message@npm:^21.4.0":
+  version: 21.4.0
+  resolution: "@commitlint/message@npm:21.4.0"
+  checksum: e4aa732817c2eb2a7abe619a7de46059e9dad00599ce02b3b4dd1018e8d655f66a0a13540836a2181d88456b2c93a07eb600ff067390ed26cd52ebb7c708846d
   languageName: node
   linkType: hard
 
-"@commitlint/parse@npm:^21.3.0":
-  version: 21.3.0
-  resolution: "@commitlint/parse@npm:21.3.0"
+"@commitlint/parse@npm:^21.4.0":
+  version: 21.4.0
+  resolution: "@commitlint/parse@npm:21.4.0"
   dependencies:
-    "@commitlint/types": ^21.3.0
+    "@commitlint/types": ^21.4.0
     conventional-changelog-angular: ^9.0.0
     conventional-commits-parser: ^7.0.0
-  checksum: a6761ef460fc619f8acc0765ff9a8bdaf6f0af7debd67729e777b6115d31e7bd145cf48268ab9df6a537bc7f38f681f3e918286478af7d5563c7459204507cfd
+  checksum: 78fdcfd2dbbc748e06aa92ebea76983e445c4a1fc3564a23f75f096951714f0dc5d4fc25cdb916fb21d9f114bbafbde4796e153b33f5dda6f943169fe0a89f48
   languageName: node
   linkType: hard
 
-"@commitlint/read@npm:^21.3.0":
-  version: 21.3.0
-  resolution: "@commitlint/read@npm:21.3.0"
+"@commitlint/read@npm:^21.4.0":
+  version: 21.4.0
+  resolution: "@commitlint/read@npm:21.4.0"
   dependencies:
-    "@commitlint/top-level": ^21.2.0
-    "@commitlint/types": ^21.3.0
+    "@commitlint/top-level": ^21.4.0
+    "@commitlint/types": ^21.4.0
     "@conventional-changelog/git-client": ^3.0.0
     tinyexec: ^1.0.0
-  checksum: 9011456c5036b6f786542f8040d34922ffcd19cfe6c8242f820b8d5bc704f79e14d49ed35d459786e29aa9948e89e642198b3d64808c31229e37259b4021ca3a
+  checksum: db65b28f967b041efe244530357dd21b22d5e7a8c62681179e7d909c803f0fd47ddd5cdb62b214908fba0e81f83e965fba610b8fe4ce973a26b3a6f0787d32ad
   languageName: node
   linkType: hard
 
-"@commitlint/resolve-extends@npm:^21.3.0":
-  version: 21.3.0
-  resolution: "@commitlint/resolve-extends@npm:21.3.0"
+"@commitlint/resolve-extends@npm:^21.4.0":
+  version: 21.4.0
+  resolution: "@commitlint/resolve-extends@npm:21.4.0"
   dependencies:
-    "@commitlint/config-validator": ^21.3.0
-    "@commitlint/types": ^21.3.0
+    "@commitlint/config-validator": ^21.4.0
+    "@commitlint/types": ^21.4.0
     es-toolkit: ^1.46.0
     global-directory: ^5.0.0
     resolve-from: ^5.0.0
-  checksum: a4bc60c0a7622693b09b35e878285c4884601e6dfc9a5f6e51437c33bd2955669df6e686c2034743f3ec5f1acd778259f1b33e024deee671fcbf13d41155425d
+  checksum: e2754534e6601b763c17bafc6919cf1ee898fadeb5491180ef959a8be8dfae63e1a49179eed4b7a957b486cef9360a6ff60aa341c63bc67e40d1af106012e24d
   languageName: node
   linkType: hard
 
-"@commitlint/rules@npm:^21.3.0":
-  version: 21.3.0
-  resolution: "@commitlint/rules@npm:21.3.0"
+"@commitlint/rules@npm:^21.4.0":
+  version: 21.4.0
+  resolution: "@commitlint/rules@npm:21.4.0"
   dependencies:
-    "@commitlint/ensure": ^21.3.0
-    "@commitlint/message": ^21.2.0
-    "@commitlint/to-lines": ^21.0.1
-    "@commitlint/types": ^21.3.0
-  checksum: 0dec0de658ca603d70c4ec7a1ba59facf45d81536a11c78722bbd2d84fba519cbbbb3c51225052f4753d081ad309c08542ec7d6564a1fb016dafe2c8143b3d1b
+    "@commitlint/ensure": ^21.4.0
+    "@commitlint/message": ^21.4.0
+    "@commitlint/to-lines": ^21.4.0
+    "@commitlint/types": ^21.4.0
+  checksum: 5c31679ce81c12ee4c9e36b564f3ab60c603bb9b49651f8ddb0cd6cfb52c03f1c962b92fcbfcdaccb932e465f7ea360a06d2ea1e2bf674609c8a804b1d6a1f43
   languageName: node
   linkType: hard
 
-"@commitlint/to-lines@npm:^21.0.1":
-  version: 21.0.1
-  resolution: "@commitlint/to-lines@npm:21.0.1"
-  checksum: 4b4c432e547e687735d853ab23c629c03926311d3b1ae21d289e54d05ba4677123ccc5e382c94d289044d24d3c789e2cf56cf98e3458475524473b887f0a1f2c
+"@commitlint/to-lines@npm:^21.4.0":
+  version: 21.4.0
+  resolution: "@commitlint/to-lines@npm:21.4.0"
+  checksum: c7beea2de6fcc89f6dce0d51e946b1f34e77183e12cf7fa5dc05b4929453b2d253a527d1dbe87a0f8a518901ab03951d65c63180d922f966cc32d982eaff0652
   languageName: node
   linkType: hard
 
-"@commitlint/top-level@npm:^21.2.0":
-  version: 21.2.0
-  resolution: "@commitlint/top-level@npm:21.2.0"
+"@commitlint/top-level@npm:^21.4.0":
+  version: 21.4.0
+  resolution: "@commitlint/top-level@npm:21.4.0"
   dependencies:
     escalade: ^3.2.0
-  checksum: 93df951010309533eb091ca141fe12e1c49205c5975a32b2327688a51a124ae68f22412f157eddf138bbb93b55b9fb7e9056b6174c7a6a3d694061bed2b92d77
+  checksum: 1ebe4ae7327468c108e4c8d126c03210acd44c521def117965b5355867b2671cf9b07a0895ac2b6ce2bae5ac831829676d707fe3254631e9334d694b5af3e765
   languageName: node
   linkType: hard
 
-"@commitlint/types@npm:^21.3.0":
-  version: 21.3.0
-  resolution: "@commitlint/types@npm:21.3.0"
+"@commitlint/types@npm:^21.4.0":
+  version: 21.4.0
+  resolution: "@commitlint/types@npm:21.4.0"
   dependencies:
     conventional-commits-parser: ^7.0.0
     picocolors: ^1.1.1
-  checksum: 7849168cd29c11c42b4980d92d4acea2341f213d14e2f3dd2d36c35e932050e0343c735b2e057403cd4bb7fd4d8f51da6fbc1e7fc253cc843015ec4d1ba607a4
+  checksum: 0f6d62003c2a574a36ba57e10edaa0e12ce2aca886ca3958ae6be71ed8d116e385ddd4d9d48494e57b2161deb862dd4f6e168c844bb59d58535661bbb3ecf48b
   languageName: node
   linkType: hard
 
@@ -1113,15 +1086,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ansi-styles@npm:^3.2.1":
-  version: 3.2.1
-  resolution: "ansi-styles@npm:3.2.1"
-  dependencies:
-    color-convert: ^1.9.0
-  checksum: d85ade01c10e5dd77b6c89f34ed7531da5830d2cb5882c645f330079975b716438cd7ebb81d0d6e6b4f9c577f19ae41ab55f07f19786b02f9dfd9e0377395665
-  languageName: node
-  linkType: hard
-
 "ansi-styles@npm:^4.1.0":
   version: 4.3.0
   resolution: "ansi-styles@npm:4.3.0"
@@ -1169,6 +1133,13 @@ __metadata:
   version: 2.0.1
   resolution: "argparse@npm:2.0.1"
   checksum: 83644b56493e89a254bae05702abf3a1101b4fa4d0ca31df1c9985275a5a5bd47b3c27b7fa0b71098d41114d8ca000e6ed90cad764b306f8a503665e4d517ced
+  languageName: node
+  linkType: hard
+
+"argparse@npm:^3.0.3":
+  version: 3.0.5
+  resolution: "argparse@npm:3.0.5"
+  checksum: 21d3620ceb025ccb18cae699475fff619304c02c252ed23ad1d76d30a6644da1a2719d61a8449b9475879b07038b778a91c48542502c0c7e6c83e4213dd9c683
   languageName: node
   linkType: hard
 
@@ -1304,17 +1275,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chalk@npm:^2.0.0":
-  version: 2.4.2
-  resolution: "chalk@npm:2.4.2"
-  dependencies:
-    ansi-styles: ^3.2.1
-    escape-string-regexp: ^1.0.5
-    supports-color: ^5.3.0
-  checksum: ec3661d38fe77f681200f878edbd9448821924e0f93a9cefc0e26a33b145f1027a2084bf19967160d11e1f03bfe4eaffcabf5493b89098b2782c3fe0b03d80c2
-  languageName: node
-  linkType: hard
-
 "chalk@npm:^4.0.0":
   version: 4.1.2
   resolution: "chalk@npm:4.1.2"
@@ -1376,28 +1336,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"color-convert@npm:^1.9.0":
-  version: 1.9.3
-  resolution: "color-convert@npm:1.9.3"
-  dependencies:
-    color-name: 1.1.3
-  checksum: fd7a64a17cde98fb923b1dd05c5f2e6f7aefda1b60d67e8d449f9328b4e53b228a428fd38bfeaeb2db2ff6b6503a776a996150b80cdf224062af08a5c8a3a203
-  languageName: node
-  linkType: hard
-
 "color-convert@npm:^2.0.1":
   version: 2.0.1
   resolution: "color-convert@npm:2.0.1"
   dependencies:
     color-name: ~1.1.4
   checksum: 79e6bdb9fd479a205c71d89574fccfb22bd9053bd98c6c4d870d65c132e5e904e6034978e55b43d69fcaa7433af2016ee203ce76eeba9cfa554b373e7f7db336
-  languageName: node
-  linkType: hard
-
-"color-name@npm:1.1.3":
-  version: 1.1.3
-  resolution: "color-name@npm:1.1.3"
-  checksum: 09c5d3e33d2105850153b14466501f2bfb30324a2f76568a408763a3b7433b0e50e5b4ab1947868e65cb101bb7cb75029553f2c333b6d4b8138a73fcc133d69d
   languageName: node
   linkType: hard
 
@@ -1470,20 +1414,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cosmiconfig@npm:^9.0.1":
-  version: 9.0.1
-  resolution: "cosmiconfig@npm:9.0.1"
+"cosmiconfig@npm:^10.0.0":
+  version: 10.0.1
+  resolution: "cosmiconfig@npm:10.0.1"
   dependencies:
     env-paths: ^2.2.1
-    import-fresh: ^3.3.0
-    js-yaml: ^4.1.0
-    parse-json: ^5.2.0
-  peerDependencies:
-    typescript: ">=4.9.5"
-  peerDependenciesMeta:
-    typescript:
-      optional: true
-  checksum: 7cc04fcbb04f72db1074ee754952a6a0a228d07932d076b0e4fc82c75bc14aa0b0cb7989c161710e038ea42539d919d643a2b268c580ac7da7b3dedd52d8bb7b
+    js-yaml: ^5.4.1
+  checksum: 29dd2dc5d78f87a9351c77ad9b65cffbe676b5f53a709e86513acda921d232e68792b7cdfbaba7fdcf708ea93176124058f0544d3b7629ab33f7904abc1ba48c
   languageName: node
   linkType: hard
 
@@ -1675,15 +1612,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"error-ex@npm:^1.3.1":
-  version: 1.3.2
-  resolution: "error-ex@npm:1.3.2"
-  dependencies:
-    is-arrayish: ^0.2.1
-  checksum: c1c2b8b65f9c91b0f9d75f0debaa7ec5b35c266c2cac5de412c1a6de86d4cbae04ae44e510378cb14d032d0645a36925d0186f8bb7367bcc629db256b743a001
-  languageName: node
-  linkType: hard
-
 "es-toolkit@npm:^1.46.0":
   version: 1.46.1
   resolution: "es-toolkit@npm:1.46.1"
@@ -1707,13 +1635,6 @@ __metadata:
   version: 3.2.0
   resolution: "escalade@npm:3.2.0"
   checksum: 47b029c83de01b0d17ad99ed766347b974b0d628e848de404018f3abee728e987da0d2d370ad4574aa3d5b5bfc368754fd085d69a30f8e75903486ec4b5b709e
-  languageName: node
-  linkType: hard
-
-"escape-string-regexp@npm:^1.0.5":
-  version: 1.0.5
-  resolution: "escape-string-regexp@npm:1.0.5"
-  checksum: 6092fda75c63b110c706b6a9bfde8a612ad595b628f0bd2147eea1d3406723020810e591effc7db1da91d80a71a737a313567c5abb3813e8d9c71f4aa595b410
   languageName: node
   linkType: hard
 
@@ -2214,13 +2135,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"has-flag@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "has-flag@npm:3.0.0"
-  checksum: 4a15638b454bf086c8148979aae044dd6e39d63904cd452d970374fa6a87623423da485dfb814e7be882e05c096a7ccf1ebd48e7e7501d0208d8384ff4dea73b
-  languageName: node
-  linkType: hard
-
 "has-flag@npm:^4.0.0":
   version: 4.0.0
   resolution: "has-flag@npm:4.0.0"
@@ -2313,7 +2227,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"import-fresh@npm:^3.2.1, import-fresh@npm:^3.3.0":
+"import-fresh@npm:^3.2.1":
   version: 3.3.0
   resolution: "import-fresh@npm:3.3.0"
   dependencies:
@@ -2396,13 +2310,6 @@ __metadata:
   version: 2.0.0
   resolution: "ip@npm:2.0.0"
   checksum: cfcfac6b873b701996d71ec82a7dd27ba92450afdb421e356f44044ed688df04567344c36cbacea7d01b1c39a4c732dc012570ebe9bebfb06f27314bca625349
-  languageName: node
-  linkType: hard
-
-"is-arrayish@npm:^0.2.1":
-  version: 0.2.1
-  resolution: "is-arrayish@npm:0.2.1"
-  checksum: eef4417e3c10e60e2c810b6084942b3ead455af16c4509959a27e490e7aee87cfb3f38e01bbde92220b528a0ee1a18d52b787e1458ee86174d8c7f0e58cd488f
   languageName: node
   linkType: hard
 
@@ -2498,13 +2405,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"js-tokens@npm:^4.0.0":
-  version: 4.0.0
-  resolution: "js-tokens@npm:4.0.0"
-  checksum: 8a95213a5a77deb6cbe94d86340e8d9ace2b93bc367790b260101d2f36a2eaf4e4e22d9fa9cf459b38af3a32fb4190e638024cf82ec95ef708680e405ea7cc78
-  languageName: node
-  linkType: hard
-
 "js-yaml@npm:^4.1.0":
   version: 4.1.0
   resolution: "js-yaml@npm:4.1.0"
@@ -2516,10 +2416,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"json-parse-even-better-errors@npm:^2.3.0":
-  version: 2.3.1
-  resolution: "json-parse-even-better-errors@npm:2.3.1"
-  checksum: 798ed4cf3354a2d9ccd78e86d2169515a0097a5c133337807cdf7f1fc32e1391d207ccfc276518cc1d7d8d4db93288b8a50ba4293d212ad1336e52a8ec0a941f
+"js-yaml@npm:^5.4.1":
+  version: 5.7.0
+  resolution: "js-yaml@npm:5.7.0"
+  dependencies:
+    argparse: ^3.0.3
+  bin:
+    js-yaml: bin/js-yaml.mjs
+  checksum: 0f6b208f5cd5fcb3aca382b1de0626d4d9129f6216c12ee550bba23d04719945cb8a0dc36833c926971672f654ec916c5a5edccba8cb3a1ac44e28cddf440671
   languageName: node
   linkType: hard
 
@@ -2571,13 +2475,6 @@ __metadata:
   version: 0.17.0
   resolution: "lexure@npm:0.17.0"
   checksum: 95797b0ada9452bcdfdd30997572ab1673de1b2583a5af2fa309aa3587ec3b95ba361880b333ed446a6b0f07764b6d8d2cf1d72083c61fa9f96c06181f194453
-  languageName: node
-  linkType: hard
-
-"lines-and-columns@npm:^1.1.6":
-  version: 1.2.4
-  resolution: "lines-and-columns@npm:1.2.4"
-  checksum: 0c37f9f7fa212b38912b7145e1cd16a5f3cd34d782441c3e6ca653485d326f58b3caccda66efce1c5812bde4961bbde3374fae4b0d11bf1226152337f3894aa5
   languageName: node
   linkType: hard
 
@@ -3161,18 +3058,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"parse-json@npm:^5.2.0":
-  version: 5.2.0
-  resolution: "parse-json@npm:5.2.0"
-  dependencies:
-    "@babel/code-frame": ^7.0.0
-    error-ex: ^1.3.1
-    json-parse-even-better-errors: ^2.3.0
-    lines-and-columns: ^1.1.6
-  checksum: 62085b17d64da57f40f6afc2ac1f4d95def18c4323577e1eced571db75d9ab59b297d1d10582920f84b15985cbfc6b6d450ccbf317644cfa176f3ed982ad87e2
-  languageName: node
-  linkType: hard
-
 "path-exists@npm:^4.0.0":
   version: 4.0.0
   resolution: "path-exists@npm:4.0.0"
@@ -3737,15 +3622,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"supports-color@npm:^5.3.0":
-  version: 5.5.0
-  resolution: "supports-color@npm:5.5.0"
-  dependencies:
-    has-flag: ^3.0.0
-  checksum: 95f6f4ba5afdf92f495b5a912d4abee8dcba766ae719b975c56c084f5004845f6f5a5f7769f52d53f40e21952a6d87411bafe34af4a01e65f9926002e38e1dac
-  languageName: node
-  linkType: hard
-
 "supports-color@npm:^7.1.0":
   version: 7.2.0
   resolution: "supports-color@npm:7.2.0"
@@ -3783,8 +3659,8 @@ __metadata:
     "@bitomic/eslint-config": 1.3.0
     "@bitomic/material-colors": ^1.1.0
     "@bitomic/utilities": ^1.1.0
-    "@commitlint/cli": ^21.3.0
-    "@commitlint/config-conventional": ^21.3.0
+    "@commitlint/cli": ^21.4.0
+    "@commitlint/config-conventional": ^21.4.0
     "@discordjs/rest": ^1.7.1
     "@sapphire/decorators": ^5.0.0
     "@sapphire/framework": 3.2.0
